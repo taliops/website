@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="TaliOps - Enterprise Architecture, Cloud Transformation, and DevOps Consulting. Strategic technology consulting for maritime, automotive, and enterprise sectors.">
+    <meta name="keywords" content="enterprise architecture, cloud transformation, DevOps, maritime operations, cloud consulting, Azure, AWS, Kubernetes">
+    <title>TaliOps - Enterprise Architecture & Cloud Transformation Consulting</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'dark-bg': '#0a0a0a',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        html {
+            scroll-behavior: smooth;
+            background-color: #0a0a0a;
+        }
+        body {
+            background-color: #0a0a0a;
+        }
+    </style>
+</head>
+<body class="bg-black text-gray-100">
+    <!-- Navigation -->
+    <nav class="bg-slate-800 shadow-lg fixed w-full z-50" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <div class="flex items-center">
+                    <span class="text-2xl font-bold text-gray-100">Tali<span class="text-blue-400">Ops</span></span>
+                </div>
+
+                <div class="hidden md:flex space-x-8">
+                    <a href="#services" class="text-gray-300 hover:text-blue-400 transition">Services</a>
+                    <a href="#expertise" class="text-gray-300 hover:text-blue-400 transition">Expertise</a>
+                    <a href="#approach" class="text-gray-300 hover:text-blue-400 transition">Approach</a>
+                    <a href="#contact" class="text-gray-300 hover:text-blue-400 transition">Contact</a>
+                </div>
+
+                <button class="md:hidden text-gray-300" id="mobile-menu-button">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <div class="hidden md:hidden bg-slate-800 border-t border-slate-700" id="mobile-menu">
+            <div class="px-4 py-4 space-y-3">
+                <a href="#services" class="block text-gray-300 hover:text-blue-400">Services</a>
+                <a href="#expertise" class="block text-gray-300 hover:text-blue-400">Expertise</a>
+                <a href="#approach" class="block text-gray-300 hover:text-blue-400">Approach</a>
+                <a href="#contact" class="block text-gray-300 hover:text-blue-400">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="pt-32 pb-20 px-4 bg-slate-900">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center max-w-4xl mx-auto">
+                <h1 class="text-5xl md:text-6xl font-bold text-gray-100 mb-6">
+                    Enterprise Architecture That Bridges Business & Technology
+                </h1>
+                <p class="text-xl text-gray-300 mb-8 leading-relaxed">
+                    Strategic technology consulting for organizations navigating complex operational landscapes, cloud transformation, and digital modernization across maritime, automotive, and enterprise sectors.
+                </p>
+                <a href="#contact" class="inline-flex items-center px-8 py-4 bg-blue-600 text-white font-semibold rounded-lg hover:bg-blue-500 transition shadow-lg">
+                    Start a Conversation
+                    <svg class="ml-2 w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-slate-800">
+        <div class="max-w-7xl mx-auto px-4">
+            <h2 class="text-4xl font-bold text-gray-100 mb-4 text-center">Core Services</h2>
+            <p class="text-xl text-gray-300 mb-16 text-center max-w-3xl mx-auto">
+                Comprehensive architecture and engineering services that transform operational challenges into strategic advantages
+            </p>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-slate-700 p-8 rounded-xl border-2 border-slate-600 hover:border-blue-500 transition">
+                    <svg class="text-blue-400 mb-4 w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                    </svg>
+                    <h3 class="text-2xl font-bold text-gray-100 mb-4">Maritime & Operations Architecture</h3>
+                    <p class="text-gray-300 mb-4">
+                        Specialized architecture for complex operational environments including fleet management, port operations, and multi-vessel coordination. Deep experience with OT/IT integration, IoT infrastructure, and real-time operational systems across maritime and industrial sectors.
+                    </p>
+                    <ul class="space-y-2 text-gray-400">
+                        <li>• Operational systems integration across fleet and terminal environments</li>
+                        <li>• IoT infrastructure and data pipeline design</li>
+                        <li>• Regulatory compliance and sustainability reporting</li>
+                        <li>• Real-time operational visibility and analytics</li>
+                    </ul>
+                </div>
+
+                <div class="bg-slate-700 p-8 rounded-xl border-2 border-slate-600 hover:border-blue-500 transition">
+                    <svg class="text-blue-400 mb-4 w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 15a4 4 0 004 4h9a5 5 0 10-.1-9.999 5.002 5.002 0 10-9.78 2.096A4.001 4.001 0 003 15z"></path>
+                    </svg>
+                    <h3 class="text-2xl font-bold text-gray-100 mb-4">Cloud Transformation & Migration</h3>
+                    <p class="text-gray-300 mb-4">
+                        End-to-end cloud strategy and execution leveraging 15+ years of infrastructure expertise. From data center exits to cloud-native architectures, we guide organizations through secure, efficient hybrid and multi-cloud transitions.
+                    </p>
+                    <ul class="space-y-2 text-gray-400">
+                        <li>• Multi-cloud strategy (Azure, AWS, GCP)</li>
+                        <li>• Data center exit and migration planning</li>
+                        <li>• Cloud-native application architecture</li>
+                        <li>• Hybrid cloud infrastructure design</li>
+                    </ul>
+                </div>
+
+                <div class="bg-slate-700 p-8 rounded-xl border-2 border-slate-600 hover:border-blue-500 transition">
+                    <svg class="text-blue-400 mb-4 w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z"></path>
+                    </svg>
+                    <h3 class="text-2xl font-bold text-gray-100 mb-4">DevOps & Automation Services</h3>
+                    <p class="text-gray-300 mb-4">
+                        Modern DevOps practices, CI/CD pipelines, and intelligent automation that accelerate delivery while maintaining security and compliance. Expertise in containerization, orchestration, and infrastructure as code.
+                    </p>
+                    <ul class="space-y-2 text-gray-400">
+                        <li>• Docker, Kubernetes, OpenShift orchestration</li>
+                        <li>• Infrastructure as Code (Terraform, Ansible)</li>
+                        <li>• CI/CD pipeline design and implementation</li>
+                        <li>• Intelligent automation and RPA integration</li>
+                    </ul>
+                </div>
+
+                <div class="bg-slate-700 p-8 rounded-xl border-2 border-slate-600 hover:border-blue-500 transition">
+                    <svg class="text-blue-400 mb-4 w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9"></path>
+                    </svg>
+                    <h3 class="text-2xl font-bold text-gray-100 mb-4">Enterprise Architecture & Integration</h3>
+                    <p class="text-gray-300 mb-4">
+                        Strategic architectural guidance that aligns technology portfolios with business objectives. From API-driven transformation to modern data architecture, we build the foundations for scalable, future-ready enterprises.
+                    </p>
+                    <ul class="space-y-2 text-gray-400">
+                        <li>• Application portfolio strategy and rationalization</li>
+                        <li>• API and integration architecture</li>
+                        <li>• Data architecture and analytics platforms</li>
+                        <li>• Technical due diligence and roadmap development</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Expertise Section -->
+    <section id="expertise" class="py-20 bg-slate-900">
+        <div class="max-w-7xl mx-auto px-4">
+            <h2 class="text-4xl font-bold text-gray-100 mb-4 text-center">Industry Expertise</h2>
+            <p class="text-xl text-gray-300 mb-16 text-center max-w-3xl mx-auto">
+                Cross-industry experience that brings fresh perspectives and proven patterns from diverse operational contexts
+            </p>
+
+            <div class="grid md:grid-cols-3 gap-8 mb-16">
+                <div class="bg-slate-800 p-8 rounded-xl shadow-lg border border-slate-700">
+                    <h3 class="text-xl font-bold text-gray-100 mb-3">Maritime & Shipping</h3>
+                    <p class="text-gray-300">
+                        Domain architecture for large-scale maritime operations including fleet management, port systems, and compliance reporting. Experience with 35+ vessel fleets and 20+ port operations.
+                    </p>
+                </div>
+
+                <div class="bg-slate-800 p-8 rounded-xl shadow-lg border border-slate-700">
+                    <h3 class="text-xl font-bold text-gray-100 mb-3">Automotive & Manufacturing</h3>
+                    <p class="text-gray-300">
+                        Digital transformation and cloud architecture for global automotive operations, dealer management systems, and market digitalization across 22+ European markets.
+                    </p>
+                </div>
+
+                <div class="bg-slate-800 p-8 rounded-xl shadow-lg border border-slate-700">
+                    <h3 class="text-xl font-bold text-gray-100 mb-3">Telecommunications & IoT</h3>
+                    <p class="text-gray-300">
+                        15+ years in telecom OSS/BSS systems, network management, provisioning platforms, and large-scale IoT infrastructure for Tier 1 operators across Europe and Central Asia.
+                    </p>
+                </div>
+            </div>
+
+            <div class="bg-slate-800 p-8 rounded-xl shadow-lg border border-slate-700">
+                <h3 class="text-2xl font-bold text-gray-100 mb-6">Technology Stack</h3>
+                <div class="grid md:grid-cols-4 gap-6">
+                    <div>
+                        <h4 class="font-semibold text-gray-100 mb-3">Cloud Platforms</h4>
+                        <ul class="space-y-1 text-gray-400">
+                            <li>Azure</li>
+                            <li>AWS</li>
+                            <li>Google Cloud</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="font-semibold text-gray-100 mb-3">Orchestration</h4>
+                        <ul class="space-y-1 text-gray-400">
+                            <li>Kubernetes</li>
+                            <li>OpenShift</li>
+                            <li>Docker</li>
+                            <li>LXC</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="font-semibold text-gray-100 mb-3">Automation</h4>
+                        <ul class="space-y-1 text-gray-400">
+                            <li>Terraform</li>
+                            <li>Ansible</li>
+                            <li>Power Platform</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="font-semibold text-gray-100 mb-3">Integration</h4>
+                        <ul class="space-y-1 text-gray-400">
+                            <li>API Architecture</li>
+                            <li>Event-Driven Systems</li>
+                            <li>Data Pipelines</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Approach Section -->
+    <section id="approach" class="py-20 bg-slate-800">
+        <div class="max-w-4xl mx-auto px-4">
+            <h2 class="text-4xl font-bold text-gray-100 mb-4 text-center">The TaliOps Approach</h2>
+            <p class="text-xl text-gray-300 mb-12 text-center">
+                Architecture grounded in operational reality and business value
+            </p>
+
+            <div class="space-y-8">
+                <div class="flex gap-6">
+                    <div class="flex-shrink-0 w-12 h-12 bg-blue-600 text-white rounded-full flex items-center justify-center font-bold text-xl">
+                        1
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold text-gray-100 mb-2">Business-First Understanding</h3>
+                        <p class="text-gray-300">
+                            We start by deeply understanding your operational challenges and business objectives. Technology decisions flow from business needs, not the other way around.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="flex gap-6">
+                    <div class="flex-shrink-0 w-12 h-12 bg-blue-600 text-white rounded-full flex items-center justify-center font-bold text-xl">
+                        2
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold text-gray-100 mb-2">Cross-Boundary Collaboration</h3>
+                        <p class="text-gray-300">
+                            The best solutions emerge when we bridge organizational silos. We facilitate transparent communication between business stakeholders, operations teams, and technical delivery.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="flex gap-6">
+                    <div class="flex-shrink-0 w-12 h-12 bg-blue-600 text-white rounded-full flex items-center justify-center font-bold text-xl">
+                        3
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold text-gray-100 mb-2">Pragmatic Architecture</h3>
+                        <p class="text-gray-300">
+                            We design solutions that balance innovation with practicality. Our architectural decisions consider your existing constraints, team capabilities, and realistic implementation timelines.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="flex gap-6">
+                    <div class="flex-shrink-0 w-12 h-12 bg-blue-600 text-white rounded-full flex items-center justify-center font-bold text-xl">
+                        4
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold text-gray-100 mb-2">Hands-On Delivery</h3>
+                        <p class="text-gray-300">
+                            We don't just create PowerPoint architectures. We roll up our sleeves and work alongside your teams through implementation, troubleshooting, and optimization.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Background Section -->
+    <section class="py-20 bg-slate-950 text-white">
+        <div class="max-w-4xl mx-auto px-4">
+            <h2 class="text-4xl font-bold mb-8 text-center">About Oliver Tali</h2>
+            <div class="text-lg text-gray-300 space-y-4">
+                <p>
+                    With over 20 years of experience spanning IT, telecommunications, automotive, and maritime industries, I've learned that the most valuable expertise comes not from specializing narrowly, but from understanding how different sectors, technologies, and business models interconnect.
+                </p>
+                <p>
+                    My career has taken me from hands-on integration engineering at Ericsson, through solution architecture for global automotive digital transformation at Volvo Cars, to domain architecture for large-scale maritime operations at Stena Line. This diverse background allows me to see opportunities and patterns that others might miss.
+                </p>
+                <p>
+                    I'm passionate about the intersection of business and technology—translating stakeholder needs into architectural decisions, building international client relationships, and solving complex technical challenges. Whether working on IoT infrastructure for a 35-vessel fleet or orchestrating cloud migrations across 22 markets, I'm energized by both the technical depth and the human element of driving meaningful change.
+                </p>
+                <p>
+                    I value being direct, transparent, and collaborative. The best solutions emerge when we genuinely listen and communicate openly across organizational boundaries.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-slate-900">
+        <div class="max-w-4xl mx-auto px-4 text-center">
+            <h2 class="text-4xl font-bold text-gray-100 mb-4">Let's Discuss Your Challenge</h2>
+            <p class="text-xl text-gray-300 mb-12">
+                Whether you're navigating cloud transformation, operational system integration, or enterprise architecture challenges, I'd be happy to explore how TaliOps can help.
+            </p>
+
+            <div class="flex flex-col sm:flex-row gap-6 justify-center items-center">
+                <a href="/cdn-cgi/l/email-protection#147b787d627166546075787d7b64673a777b79" class="inline-flex items-center px-8 py-4 bg-blue-600 text-white font-semibold rounded-lg hover:bg-blue-500 transition shadow-lg">
+                    <svg class="mr-2 w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                    </svg>
+                    <span class="__cf_email__" data-cfemail="492625203f2c3b093d28252026393a672a2624">[email&#160;protected]</span>
+                </a>
+                <a href="https://www.linkedin.com/in/oliver-tali" target="_blank" rel="noopener noreferrer" class="inline-flex items-center px-8 py-4 bg-slate-700 text-white font-semibold rounded-lg hover:bg-slate-600 transition shadow-lg">
+                    <svg class="mr-2 w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                    </svg>
+                    Connect on LinkedIn
+                </a>
+            </div>
+
+            <p class="mt-12 text-gray-400">
+                Based in Greater Gothenburg Metropolitan Area, Sweden<br>
+                Serving clients across Europe and beyond
+            </p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-950 text-slate-400 py-8 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <p class="text-lg font-semibold mb-2">
+                <span class="text-white">Tali</span><span class="text-blue-400">Ops</span>
+            </p>
+            <p class="text-sm">
+                Enterprise Architecture | Cloud Transformation | DevOps Consulting
+            </p>
+            <p class="text-sm mt-4">
+                © <span id="year"></span> TaliOps. All rights reserved.
+            </p>
+        </div>
+    </footer>
+
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+        // Mobile menu toggle
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu when clicking a link
+        const mobileLinks = mobileMenu.querySelectorAll('a');
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Set current year in footer
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
